@@ -30,7 +30,7 @@ jobs:
       - run: npm run test:e2e --workspace @rafik/frontend -- --empty-database --project=chromium onboarding.e2e.ts
       - run: npm run backend:stop
         if: always()
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: browser-failures
