@@ -20,12 +20,7 @@ export function secureTooling({ check = false, installationRoot = root } = {}) {
   }
   const fromExpo = createRequire(expo)
   const cli = fromExpo.resolve('@expo/cli/package.json')
-  const config = fromExpo.resolve('@expo/config/package.json')
-  const locations = {
-    '@expo/cli': cli,
-    deepmerge: createRequire(config).resolve('deepmerge/package.json'),
-    zod: createRequire(cli).resolve('zod/package.json'),
-  }
+  const locations = { '@expo/cli': cli }
   const manifest = JSON.parse(
     readFileSync(new URL('./tooling-security-patches.json', import.meta.url)),
   )
