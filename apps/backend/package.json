@@ -79,7 +79,7 @@
     "@rafik/shared": "1.0.0-beta.3",
     "pg": "8.16.3",
     "prisma": "7.10.1",
-    "swagger-ui-dist": "5.33.3",
+    "swagger-ui-dist": "5.36.0",
     "tsx": "4.20.6"
   }
 }
