@@ -22,7 +22,7 @@
     "expo-linking": "~58.0.13",
     "expo-router": "~58.0.23",
     "expo-secure-store": "~58.0.2",
-    "expo-splash-screen": "~58.0.10",
+    "expo-splash-screen": "~58.0.15",
     "expo-sqlite": "~58.0.13",
     "expo-status-bar": "~58.0.3",
     "lucide-react-native": "^1.66.0",
